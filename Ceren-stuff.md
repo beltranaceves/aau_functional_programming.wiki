@@ -219,5 +219,3 @@
 *   **Artifacts you may be asked to sketch from memory:** the DSM color legend; the ER’s main tables and keys; a small PVM slice starting from *Design* → *Material* as in Figs. 9.5–9.7. (Ref: *9.1.1–9.1.3*) [\[VS1__DESMI | PDF\]](https://aaudk-my.sharepoint.com/personal/qp03gg_student_aau_dk/Documents/Microsoft%20Copilot%20Chat%20Files/VS1__DESMI.pdf)
 
 ***
-
-If you want, I can spin these into a **timed mock defense** with model answers you can rehearse, or build a **one‑page crib sheet** mapping each likely question to the exact figure/table you’ll point to. Would that help, Dzheren? [\[VS1__DESMI | PDF\]](https://aaudk-my.sharepoint.com/personal/qp03gg_student_aau_dk/Documents/Microsoft%20Copilot%20Chat%20Files/VS1__DESMI.pdf)
