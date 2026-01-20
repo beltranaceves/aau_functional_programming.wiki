@@ -1,5 +1,3 @@
-Absolutely, Dzheren — I read your report end‑to‑end and built a rigorous, viva‑style question bank you could face over a five‑hour defense. I grouped the questions by theme, included targeted prompts that examiners typically use to probe depth, and tailored several specifically to you (clearly marked **\[To Dzheren]**). Each question points back to the original report (section/figure/table) and I’ve cited the uploaded PDF for traceability.
-
 ***
 
 ## 1) Big‑picture & motivation
